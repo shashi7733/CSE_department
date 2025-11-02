@@ -536,7 +536,7 @@ export default function CampusBranch() {
     <p className="text-sm text-gray-600 font-medium">CSE Department</p>
   </div>
 </div>
-          <nav className="nav">
+        <nav className="nav">
             <a href="#">Home</a>
             <a href="#">About</a>
             <a href="#">program</a>
